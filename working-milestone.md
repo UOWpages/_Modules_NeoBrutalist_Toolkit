@@ -42,8 +42,12 @@ are not yet a packaged or versioned shared release.
    components for videos and pseudo-code, with valid nesting.
 4. **Convert the lecture separately.** Map each source slide and its text,
    images, links and speaker notes to the lecture slideshow. Preserve required
-   title, content, controls, counter and keyboard-hint regions. Keep source
-   slide renderings available for comparison and retain access to the deck.
+   title, content, controls, counter and keyboard-hint regions. Keep the
+   original slide rendering in a separate expandable section on every slide
+   and retain access to the deck. Use yellow emphasis as a guide to conceptual
+   groupings, not an automatic rule: use the 3DIMD `h3-detail` structure and
+   indentation for headings and their supporting content, preserving deeper
+   source hierarchy. Do not turn every yellow instruction into a heading.
 5. **Recover images.** Follow [Recovering Gyazo images](./reference.md#recovering-gyazo-images):
    search the specified backup by ID, copy verified matches into the module's
    images folder, comment out recovered Gyazo links, and use local images with
@@ -78,6 +82,19 @@ are not yet a packaged or versioned shared release.
   descriptions are generic, and access to external Panopto and other media
   needs confirmation. Do not claim full visual or accessibility compliance
   until reviewed.
+
+### Working milestone: lecture concept grouping
+
+The AIMD lecture now uses 54 `h3-detail` headings across 20 slides, guided by
+yellow source emphasis and the 3DIMD styling. A scoped CSS adjustment preserves
+deeper source indentation; the copied 3DIMD stylesheets remain unchanged. Each
+slide retains its expandable original-slide reference.
+
+Verification compared the ordered source text, ignoring formatting whitespace,
+and preserved links, source images, notes and section names across all 41
+slides. Browser checks covered lecture navigation, the original-slide view,
+heading and indentation styles, and desktop and mobile layouts. Full
+instructional and visual review remains outstanding.
 
 ## Next milestone
 

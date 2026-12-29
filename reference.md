@@ -43,6 +43,10 @@ and conversion scripts before extracting anything.
 - Check accessibility, navigation, responsive layout and GitHub Pages paths.
 - Ensure regeneration cannot silently overwrite reviewed manual edits.
 - Pin shared releases so updates do not unexpectedly change existing sites.
+- Keep each original lecture slide available in an expandable reference section.
+- Use yellow slide emphasis as guidance for conceptual `h3-detail` groups,
+  following 3DIMD's styling and indentation without promoting every highlight
+  to a heading.
 
 ## Recovering Gyazo images
 
