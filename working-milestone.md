@@ -12,7 +12,7 @@ existing module pages during a pilot; add separately linked pages for review.
 The pilot lives in the [AIMD repository](https://github.com/UOWpages/AIMD_Tutorial_Sheets_NeoBrutalist),
 under `pilot-week-08/`, with links from its existing index. The current pilot
 changes are local and unpublished. It contains a separate site shell, a Week 8
-lecture and a Week 08/09 tutorial.
+lecture and Week 08/09, 01, draft 02, 03 and combined 04/05 tutorial pages.
 
 The design baseline is [3DIMD at commit `7426609322b7d842cc7741ac3dbb4e26c16f4d60`](https://github.com/UOWpages/3DIMD_Site/tree/7426609322b7d842cc7741ac3dbb4e26c16f4d60).
 Read its [tutorial specification](https://github.com/UOWpages/3DIMD_Site/blob/7426609322b7d842cc7741ac3dbb4e26c16f4d60/docs/final-tutorial-template-spec.md),
@@ -135,6 +135,50 @@ confirmed equal list indentation and local image enlargement.
 The source does not specify how to create the iPad screen material; the pilot
 identifies that step as a suggestion rather than an original instruction.
 The nine unresolved Gyazo references and the outstanding review above remain.
+
+### Tutorial 01 pilot
+
+Tutorial 01a and 01b are combined in a separately linked pilot page. The
+published tutorial text is retained alongside relevant Word-source details;
+the Word source also guides nested list hierarchy and restored highlights.
+Three Gyazo screenshots were recovered from the backup. A fourth, whose
+full-size Gyazo image was not found, is displayed from the Word document with
+its original reference retained.
+
+Checks covered source instruction text and links, video placement, local
+assets, list nesting, desktop and mobile layouts, navigation, and image
+expansion by mouse and keyboard. External video playback and a full human
+instructional and accessibility review remain outstanding.
+
+### Tutorial 03 pilot
+
+Tutorials 03a–03c are combined in a separately linked pilot page. The 2025/26
+Word sources guide the nested list hierarchy; an earlier 03b wording is
+retained as a labelled source note. All 18 published-page images remain in
+context. The 11 recovered Gyazo screenshots use local full-size images for
+expansion, with the original links retained as comments.
+
+Checks compared ordered source text, links and images and checked list
+nesting, local assets, navigation, desktop and mobile layouts, and image
+expansion by mouse, keyboard and touch. External media access and a full
+human instructional and accessibility review remain outstanding.
+
+### Tutorial 04/05 pilot
+
+The combined pilot keeps the published instructions alongside differences from
+both 2025/26 Word documents. Collider substeps follow their Word-source order;
+the different published order is noted. Local images replace recovered Gyazo
+references, with source links retained as comments. One published thumbnail
+differs from its linked Gyazo image, so both versions are shown; an earlier
+Word-only pointer-down graph is also retained. The full-size
+Gyazo original for `2b34005e1ac917b6b6c0abc126692338` was not found; the
+matching Word screenshot supplies local enlargement and its original link
+remains available for reference.
+
+Checks covered published text and Word-source differences, local assets, list
+nesting, pilot navigation, desktop and mobile layouts, and mouse, keyboard and
+touch image expansion. External media and instructional accessibility review
+remain outstanding.
 
 ## Next milestone
 

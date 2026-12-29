@@ -52,6 +52,43 @@ and conversion scripts before extracting anything.
   color distinctions with readable contrast, and retain relevant images and
   diagrams alongside their structured text.
 
+## Tutorial conversion and source fidelity
+
+1. Inventory the published page, legacy material and all relevant Word
+   versions before converting. Compare their text, links, images and task
+   order; do not assume a filename suffix makes a version authoritative.
+   Record missing sources and meaningful differences.
+2. Keep published instructions and relevant source-version differences in
+   context. Label conflicting or additional wording by source instead of
+   silently replacing it. Preserve instructional order; if a correction is
+   necessary, explain the source and the change in context and flag it for
+   review. Do not silently overwrite a reviewed pilot when regenerating.
+3. Recover hierarchy from Word list levels, numbering definitions and
+   restart settings when HTML lists are incomplete or invalid. Match each
+   instruction to its source and verify the resulting sequence. Nest real
+   list items, not empty placeholder parents. Render the first three levels
+   as decimal, lower-alpha and lower-roman, with equal indentation and compact
+   spacing. Where the source needs deeper levels, retain their intended
+   markers; the AIMD pilots use decimal and lower-alpha for levels four and
+   five. Preserve meaningful source highlights with readable contrast.
+4. Keep screenshots immediately below the instructions they illustrate.
+   Use in-context 3DIMD video components, verified video titles and original
+   URLs. Keep relevant video previews linked to the video rather than the
+   image viewer. Do not infer access to authenticated media from its URL.
+5. DOCX packages can contain media outside `word/media`; resolve each image
+   relationship to its actual package part rather than assuming a directory
+   or filename. Compare versions and retain distinct instructional images,
+   including those present only in an earlier Word source.
+
+Verification must compare source text and link targets, including deliberately
+renamed video labels, and account for any documented reordering. Check local
+asset paths, image associations, valid nested-list structure, markers and
+indentation. Test direct pages and the module shell at desktop and mobile
+sizes, including mouse, keyboard and touch image expansion and video-preview
+links. Check that CSS does not hide captions or notes following an image.
+Record unverified external access and outstanding human instructional,
+visual and accessibility review; automated comparisons are not a substitute.
+
 ## Recovering Gyazo images
 
 For future tutorial and lecture conversions, use the local Gyazo backup at
@@ -61,14 +98,18 @@ For future tutorial and lecture conversions, use the local Gyazo backup at
 2. Find matching files in the backup, including its ZIP archives if needed.
    Copy them into the target module repository's images folder, retaining their
    filenames. Verify the copies and do not overwrite a different existing file.
-3. Use the local images in the converted page with the 3DIMD thumbnail styling
-   and click-to-expand behaviour. If an existing thumbnail matches the recovered
-   image, reuse it and open the local full-size image rather than displaying a
-   duplicate. Check that the page's image viewer supports this behaviour.
+3. Compare each thumbnail with its linked recovered image visually and in
+   context; matching an ID or a filename alone is not enough. When they match,
+   keep the thumbnail and open the local full-size image rather than displaying
+   a duplicate. If they differ, do not bind one as the other's enlargement:
+   preserve both relevant images locally with clear source labels.
 4. Comment out the corresponding original Gyazo links in the converted HTML for
    traceability; do not leave recovered images dependent on external Gyazo URLs.
    Preserve descriptive link text where it conveys instructional meaning.
-5. If an image cannot be found, retain its original reference and report the
-   missing ID for review; do not silently remove or substitute content.
-6. Verify local paths, thumbnail display and image expansion, including within
-   the module site shell. Review image descriptions for accessibility.
+5. If the full-size Gyazo original is missing, a verified matching Word-embedded
+   image can supply local enlargement. Label its source, retain the original
+   Gyazo reference and report the missing ID; do not claim that the Gyazo
+   original was recovered. Retain distinct Word and published screenshots.
+6. Verify copies and local paths, thumbnail display and image expansion,
+   including within the module site shell. Review image descriptions and
+   keyboard access.
