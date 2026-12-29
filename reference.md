@@ -47,6 +47,10 @@ and conversion scripts before extracting anything.
 - Use yellow slide emphasis as guidance for conceptual `h3-detail` groups,
   following 3DIMD's styling and indentation without promoting every highlight
   to a heading.
+- Use source slide text size, color and list markers to guide conceptual
+  nesting. Keep numbered and bulleted groups together, preserve meaningful
+  color distinctions with readable contrast, and retain relevant images and
+  diagrams alongside their structured text.
 
 ## Recovering Gyazo images
 
