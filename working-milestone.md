@@ -1,0 +1,88 @@
+# Working milestone: AIMD pilot
+
+Status: working pilot, not a released toolkit. Recorded 29 December 2026.
+
+## Purpose and boundaries
+
+The toolkit repository owns reusable guidance and, eventually, shared designs
+and tools. Each module repository owns its teaching content, media, navigation
+and published site. Keep tutorial and lecture systems separate. Do not replace
+existing module pages during a pilot; add separately linked pages for review.
+
+The pilot lives in the [AIMD repository](https://github.com/UOWpages/AIMD_Tutorial_Sheets_NeoBrutalist),
+under `pilot-week-08/`, with links from its existing index. The current pilot
+changes are local and unpublished. It contains a separate site shell, a Week 8
+lecture and a Week 08/09 tutorial.
+
+The design baseline is [3DIMD at commit `7426609322b7d842cc7741ac3dbb4e26c16f4d60`](https://github.com/UOWpages/3DIMD_Site/tree/7426609322b7d842cc7741ac3dbb4e26c16f4d60).
+Read its [tutorial specification](https://github.com/UOWpages/3DIMD_Site/blob/7426609322b7d842cc7741ac3dbb4e26c16f4d60/docs/final-tutorial-template-spec.md),
+[tutorial playbook](https://github.com/UOWpages/3DIMD_Site/blob/7426609322b7d842cc7741ac3dbb4e26c16f4d60/docs/tutorial-conversion-playbook.md),
+[lecture specification](https://github.com/UOWpages/3DIMD_Site/blob/7426609322b7d842cc7741ac3dbb4e26c16f4d60/docs/final-lecture-template-spec.md),
+and [lecture playbook](https://github.com/UOWpages/3DIMD_Site/blob/7426609322b7d842cc7741ac3dbb4e26c16f4d60/docs/lecture-conversion-playbook.md),
+including their referenced templates and layout prompts, before converting.
+Follow their applicable rules rather than treating this milestone as a
+replacement for the specifications.
+
+The pilot copies the reference site and slideshow CSS; its site JavaScript is
+adapted for AIMD navigation, titles and recovered-image expansion. Small
+pilot-specific styles handle source formatting and mobile layout. These copies
+are not yet a packaged or versioned shared release.
+
+## Conversion procedure
+
+1. **Inventory and agree scope.** Identify the authoritative tutorial HTML,
+   DOCX, PowerPoint, media and existing URLs; record versions, missing sources
+   and uncertainties. Confirm the conversion target before editing.
+2. **Preserve a baseline.** Keep source files unchanged, preserve any earlier
+   reviewed conversion, and map source sections or slide numbers to output.
+   Never regenerate over reviewed manual edits without an explicit review step.
+3. **Convert the tutorial.** Follow the canonical tutorial page structure.
+   Keep major tasks in top-level accordions and subtasks in their parent;
+   preserve wording, order, lists and media placement. Use the reference
+   components for videos and pseudo-code, with valid nesting.
+4. **Convert the lecture separately.** Map each source slide and its text,
+   images, links and speaker notes to the lecture slideshow. Preserve required
+   title, content, controls, counter and keyboard-hint regions. Keep source
+   slide renderings available for comparison and retain access to the deck.
+5. **Recover images.** Follow [Recovering Gyazo images](./reference.md#recovering-gyazo-images):
+   search the specified backup by ID, copy verified matches into the module's
+   images folder, comment out recovered Gyazo links, and use local images with
+   thumbnail and expansion behaviour. Record unresolved IDs instead of silently
+   dropping them.
+6. **Review and verify.** Compare against sources and earlier conversions;
+   validate text sequence, media, notes, links and local paths. Test navigation,
+   accordions, image enlargement, lecture controls, mobile layouts and GitHub
+   Pages-relative paths. Check accessibility and external media access, and
+   record failures and unverified items. Automated checks supplement rather than
+   replace human instructional and visual review.
+
+## Pilot evidence and outstanding review
+
+- The tutorial was converted from `Tutorial_08_09.htm`, alongside the source
+  `Tutorial 08 09 Visual Scripting 01.htm` and DOCX. The selected lecture deck
+  is `Docs/Lectures 2026 2027/Lecture Week 08 - VS and CW2 Design.pptx`. The
+  request specified 2025–2026 as the latest material; confirm the directory
+  year discrepancy before publication.
+- The lecture pilot has 41 slides. Automated checks compared slide paragraph
+  order, embedded image bytes, hyperlinks and speaker notes with the source
+  deck, and checked that original slide renderings are present.
+- Tutorial checks compared first-pass text, links and images and checked
+  original tutorial image hashes, local paths and list nesting. Browser checks
+  covered navigation, mobile layout and image expansion.
+- Of 48 unique Gyazo IDs in the tutorial, 39 matched files in the backup and
+  are used locally. Their original links are commented out; nine unresolved
+  references remain. Existing matching thumbnails are retained, with local
+  recovered images used for expansion.
+- A complete instructional and visual review against the original tutorial
+  document and all slide renderings remains outstanding. Some image
+  descriptions are generic, and access to external Panopto and other media
+  needs confirmation. Do not claim full visual or accessibility compliance
+  until reviewed.
+
+## Next milestone
+
+Review the pilot with the module owner, resolve or explicitly accept outstanding
+issues, and only then extract the reusable pieces needed by the pilot. Decide
+how to package and pin shared releases after that review. The pilot conversion
+helper was session-only; this repository does not yet provide a reusable
+generator or an automatic regeneration workflow.
