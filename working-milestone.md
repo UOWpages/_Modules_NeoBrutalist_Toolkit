@@ -1,6 +1,6 @@
 # Working milestone: AIMD pilot
 
-Status: working pilot, not a released toolkit. Recorded 29 December 2026.
+Status: working pilot, not a released toolkit. Updated 30 December 2026.
 
 ## Purpose and boundaries
 
@@ -11,8 +11,9 @@ existing module pages during a pilot; add separately linked pages for review.
 
 The pilot lives in the [AIMD repository](https://github.com/UOWpages/AIMD_Tutorial_Sheets_NeoBrutalist),
 under `pilot-week-08/`, with links from its existing index. The current pilot
-changes are local and unpublished. It contains a separate site shell, a Week 8
-lecture and Week 08/09, 01, draft 02, 03 and combined 04/05 tutorial pages.
+changes are local and unpublished. It contains a separate site shell, Week 1
+and Week 8 lectures, and Week 08/09, 01, draft 02, 03, combined 04/05 and 07
+tutorial pages.
 
 The design baseline is [3DIMD at commit `7426609322b7d842cc7741ac3dbb4e26c16f4d60`](https://github.com/UOWpages/3DIMD_Site/tree/7426609322b7d842cc7741ac3dbb4e26c16f4d60).
 Read its [tutorial specification](https://github.com/UOWpages/3DIMD_Site/blob/7426609322b7d842cc7741ac3dbb4e26c16f4d60/docs/final-tutorial-template-spec.md),
@@ -73,9 +74,9 @@ are not yet a packaged or versioned shared release.
 
 - The tutorial was converted from `Tutorial_08_09.htm`, alongside the source
   `Tutorial 08 09 Visual Scripting 01.htm` and DOCX. The selected lecture deck
-  is `Docs/Lectures 2026 2027/Lecture Week 08 - VS and CW2 Design.pptx`. The
-  request specified 2025–2026 as the latest material; confirm the directory
-  year discrepancy before publication.
+  is `Docs/Lectures 2026 2027/Lecture Week 08 - VS and CW2 Design.pptx`.
+  The original title says 2025–2026; the pilot title was updated to 2026–2027
+  at the module owner's request. The original source remains unchanged.
 - The lecture pilot has 41 slides. Automated checks compared slide paragraph
   order, embedded image bytes, hyperlinks and speaker notes with the source
   deck, and checked that original slide renderings are present.
@@ -122,6 +123,77 @@ Checks compared all 41 slides with the prior pilot for instructional text,
 links, images, speaker notes and original-slide references. Desktop and mobile
 browser checks covered the revised lists, colors, diagrams, scrolling and
 image enlargement. Instructional and visual review remains outstanding.
+
+### Lecture 08 speaker-note media and navigation
+
+The eight unique Gyazo IDs in speaker notes on slides 35–39 were recovered
+from the backup and embedded locally in their original order. One ID has
+both GIF and MP4 versions; both are included. Original links remain as HTML
+comments. Lecture navigation now includes a compact, upward-opening
+scrollable slide-number selector. Speaker-note media uses a responsive
+horizontal layout, with matching GIF and video labels.
+
+Checks compared note references with the PowerPoint and verified backup
+copies and preservation of the other slide content. Desktop and mobile
+browser checks covered direct and shell views, selector navigation and
+keyboard controls, image expansion, and local video playback. Human
+instructional, visual and accessibility review remains outstanding.
+
+### Lecture 01 pilot
+
+The separately linked Lecture 01 pilot uses `Docs/Lectures 2026 2027/Lecture
+Week 01 - Module Intro and Software.pptx`. It retains all 71 original slide
+renderings, 42 source picture shapes, the speaker notes and five in-context
+YouTube videos. The original poster on slide 37 and workflow diagram on slide
+40 remain available in their original-slide views. The poster's grouped text
+is ordered by its position in the source rather than its shape stacking order.
+Source hyperlink targets are retained even where the speaker notes display
+truncated labels.
+
+Checks compared each slide's paragraph content, links, notes, image bytes and
+original rendering against the source; paragraph order was checked separately
+except for the source-ordered poster group. Desktop and mobile checks covered
+direct and shell views, navigation, the slide selector, note links, image
+enlargement and the no-JavaScript fallback. YouTube titles were verified, but
+external video playback and access to other external links were not tested.
+Some image descriptions are generic, and instructional, visual and
+accessibility review remains outstanding. The original title says 2025-2026;
+the pilot title was updated to 2026-2027 at the module owner's request.
+
+### Lecture image layouts and year labels
+
+The Lecture 01 and 08 pilot title slides display 2026-2027; original slide
+renderings and historical source references retain their original dates.
+Lecture 01's 2025 2026 schedule links still identify the original documents;
+their targets have not been verified as current.
+
+Responsive, lecture-scoped grids follow the source images' relative placement
+on Lecture 01 slides 28, 30, 31, 37, 40, 45 and 46, and Lecture 08 slide 11.
+Slide 28 retains both overlapping source logos as separately accessible
+images. Slide 40's extracted workflow items are reordered into the original
+Mixamo/MotionBuilder, Unity/Bolt and WebGL columns; its source diagram remains
+available. On slide 45, each image is grouped with its corresponding training
+video. The layouts stack on narrow screens and retain keyboard-accessible
+image enlargement.
+
+Regression checks compared text, links, media, notes and original-slide views
+against the reviewed pilots. Browser checks covered desktop and mobile direct
+and shell views, image layouts, enlargement and no-JavaScript fallbacks.
+External video and historical schedule access, and full instructional,
+visual and accessibility review, remain outstanding.
+
+### Working milestone: Lecture 01 slide 37
+
+The corrected poster uses compact source logos and pairs its four photos with
+their associated text, with SCC resources alongside on desktop and before the
+poster content on mobile. Its original-slide view remains available; the
+duplicate poster image was removed from the converted content. The changes
+remain local and unpublished.
+
+Targeted regression and browser checks covered content preservation, desktop
+and mobile direct and shell views, video-title layout, image enlargement and
+the no-JavaScript fallback. External video playback and full human
+instructional, visual and accessibility review remain outstanding.
 
 ### Tutorial hierarchy refinement
 
@@ -179,6 +251,25 @@ Checks covered published text and Word-source differences, local assets, list
 nesting, pilot navigation, desktop and mobile layouts, and mouse, keyboard and
 touch image expansion. External media and instructional accessibility review
 remain outstanding.
+
+### Tutorial 07 pilot
+
+The separately linked page follows the published tutorial and 2025/26 Word
+source. The earlier Word document has identical paragraph text and embedded
+image bytes. All 28 source screenshots are present; all 26 unique published
+image IDs were recovered from the backup. Two published IDs were each reused
+for two different Word screenshots: the distinct Word images are retained in
+their original positions instead of enlarging them to an unrelated image. The
+published link for the TMP import screenshot has an extra `g`; the matching
+image was recovered using the valid image ID. Original references are kept as
+comments. The source's literal `viiii.` wording is retained alongside its
+generated Roman list marker.
+
+Checks compared instructional paragraphs and all four C# panels with the
+source, verified local paths and list nesting, and tested desktop and mobile
+navigation and mouse, keyboard and touch image expansion. The YouTube title
+was verified from metadata; video playback and a human instructional,
+visual and accessibility review remain outstanding.
 
 ## Next milestone
 

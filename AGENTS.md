@@ -13,6 +13,8 @@
   in-context video components and locally expandable images as specified in
   the reference. Verify image associations rather than assuming that a Gyazo
   link and its adjacent thumbnail match.
+- For lectures, follow the reference's speaker-note media recovery, responsive
+  presentation and compact slide-selector rules; retain original slide views.
 - Verify content, links, media, paths, navigation and responsive interaction
   against the actual sources. Report missing originals, inaccessible or
   untested external media and outstanding human review.

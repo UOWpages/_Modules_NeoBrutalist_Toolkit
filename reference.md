@@ -52,6 +52,38 @@ and conversion scripts before extracting anything.
   color distinctions with readable contrast, and retain relevant images and
   diagrams alongside their structured text.
 
+## Lecture conversion: speaker notes and navigation
+
+1. Inventory speaker-note text and media links by source slide, including
+   Gyazo IDs. Recover media using [Recovering Gyazo images](#recovering-gyazo-images);
+   search for every matching filename extension, including images, GIFs and
+   videos. Verify each file against the source context before placing it.
+2. Embed recovered media in the corresponding speaker-notes section, in source
+   order. When an ID has multiple relevant formats, such as a still image and
+   a GIF or video, or both a GIF and MP4, retain and embed each format rather
+   than deduplicating them. Keep recovered original links as HTML comments;
+   preserve unresolved references and report missing files.
+3. Match speaker-note images to existing lecture media styling and the video
+   presentation: avoid white wrapper gaps or extra bands above or below images,
+   preserve aspect ratios and provide meaningful alt text and keyboard-accessible
+   enlargement. Label GIFs and videos consistently, for example “GIF version”
+   and “Video version”; videos must have playback controls. Arrange media
+   horizontally when room permits and wrap responsively as the available width
+   contracts, including in the mobile site shell.
+4. Provide a compact slide-number selector integrated with the counter, such
+   as `1/41`. Its neobrutalist popup should match the counter's width, open
+   upward and scroll through the slide numbers. Support keyboard selection,
+   focus, dismissal and the current-slide indication. Preserve previous/next
+   controls, arrow-key navigation, slide titles, boundaries and the
+   no-JavaScript slide fallback; pause playing note videos on slide changes.
+
+Verify note links and media order against the source deck, local file copies,
+all available formats, labels, thumbnail appearance and expansion, and video
+playback. Test the selector and responsive layout in direct and shell views on
+desktop and mobile, including resizing, keyboard, mouse and touch. Report
+missing originals, untested media and outstanding human instructional, visual
+and accessibility review.
+
 ## Tutorial conversion and source fidelity
 
 1. Inventory the published page, legacy material and all relevant Word
